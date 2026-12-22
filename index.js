@@ -14,7 +14,7 @@ const knex = require("knex")({
     connection: {
         host: process.env.RDS_HOSTNAME || 'localhost',
         user: process.env.RDS_USERNAME || 'gabe',
-        password: process.env.RDS_PASSWORD || 'REMOVED',
+        password: process.env.RDS_PASSWORD,
         database: process.env.RDS_DB_NAME || 'seminary',
         port: process.env.RDS_PORT || '5432',
         ssl: process.env.DB_SSL ? { rejectUnauthorized: false } : false
